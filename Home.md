@@ -1,0 +1,4 @@
+Welcome to the translationStudio2 wiki!
+
+Here are a list of pages to get started with
+* [Model Hierarchy](Object Model Hierarchy)
