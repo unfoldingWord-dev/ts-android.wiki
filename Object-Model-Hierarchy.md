@@ -1,4 +1,4 @@
-Here is a description of object models used in the app.
+Here is a description of the main Object Models used in the app.
 
 
 ####projects.ProjectManager
