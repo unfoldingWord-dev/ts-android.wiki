@@ -5,7 +5,9 @@ Here is a description of object models used in the app.
 Maintains a list of source projects within the app and handles loading the Projects, Chapters, and Frames from json provided by the DataStore.
 
 ####projects.Project
-Encapsulates the source text for a specific translation effort. This source text is subdivided into Chapters and Frames. Projects in theory may contain multiple languages, however Projects currently only support a single language "en".
+Encapsulates the source text for a specific translation effort. This source text is subdivided into Chapters and Frames.
+
+> NOTE: Projects in theory may contain multiple languages, however Projects currently only support a single language "en".
 
 ####projects.Chapter
 Encapsulates a specific set of translation Frames. Chapters mostly act to organize the translation effort into sections for better navigation.
