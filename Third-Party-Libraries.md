@@ -1,5 +1,5 @@
 ###Third Party Libraries
-* [Sliding Layer] by 6Wunderkinder
+* [Sliding Layer] by 6Wunderkinder (not currently used at the moment)
 * [Universal Image Loader] - an efficient image loading library
 * [Otto] - event bus library
 * [JTar] - library for handling tar archives
