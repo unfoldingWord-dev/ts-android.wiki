@@ -7,6 +7,7 @@
 * [JGit] - A java library for using git
 * [JSch] - A pure Java implementation of SSH2
 * [Gson] - A Java library for converting Java objects to JSON and vice versa.
+* [SpongyCastle] - Spongy Castle is the stock Bouncy Castle libraries with a couple of small changes to make it work on Android.
 
 [Universal Image Loader]:https://github.com/nostra13/Android-Universal-Image-Loader#quick-setup
 [Sliding Layer]:https://github.com/6wunderkinder/android-sliding-layer-lib
@@ -16,3 +17,4 @@
 [JGit]:https://eclipse.org/jgit/
 [JSch]:http://www.jcraft.com/jsch/
 [Gson]:https://code.google.com/p/google-gson/
+[SpongyCastle]:https://rtyley.github.io/spongycastle/
