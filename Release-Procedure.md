@@ -6,6 +6,8 @@ Here are the steps that should be taken when releasing a new version of the app.
 
 * **Update Target Languages** - The target languages can be downloaded from the server [tS API v.2 specification](https://door43.org/en/dev/api/translationstudio). You should update the appropriate file within the assets with this content.
 
+* **Run Tests** - A number of tests have been written to ensure critical components continue to function as improvements and fixes are made to the app. You should run these tests in order to ensure no regression has occurred.
+
 * **Bump Build Number** - The build number is the machine readable version of the app. This number should be incremented any time the apk is being built to be shared (not just for public releases).
 
 * **Bump Version** - Releases should cause the version numbers to be incremented according to the [Semantic Versioning](http://semver.org/) guidelines.
