@@ -10,12 +10,3 @@ You can develop using whatever tools you are comfortable with. However we strong
 
 ##What are the software dependencies?
 You can find a list of all the software dependencies in the [README](https://github.com/unfoldingWord-dev/ts-anroid/blob/master/README.md).
-
-Welcome to the translationStudio2 wiki!
-
-Here are a list of pages to get started with
-* [Model Hierarchy](Object Model Hierarchy)
-* [Supporting Classes](Supporting Classes)
-* [Third Party Libraries](Third Party Libraries)
-* [Notes](Notes)
-* [Locale Support](Locale)
