@@ -1,6 +1,6 @@
 
 ##I want to contribute
-Thanks! Head over to the [[Contributing]] article.
+Thanks! Head over to the [Contributing](https://github.com/unfoldingWord-dev/ts-requirements/wiki/Contributing) article.
 
 ##What libraries are you using?
 This project is comprised of a number of libraries. Head over to the [[Libraries]] article for a complete list.
