@@ -14,6 +14,6 @@ Here are the steps that should be taken when releasing a new version of the app.
 
 * **Tag Repository State** - Once the above steps are completed you should commit all changes and create a tag marking the release. When tagging a development build you should create a tag using the following format for the title `x.x.x-x` where the `x.x.x` is the version and the trailing `x` is the build number. For public releases (releases published to the app store) you should exclude the trailing `-x`.
 
-* **Push To Upstream** - All new code changes and tags should be pushed to the [upstream](https://github.com/Door43/translationStudio2) repository.
+* **Push To Upstream** - All new code changes and tags should be pushed to the [upstream](https://github.com/unfoldingWord-dev/ts-android) repository.
 
-* **Draft Release** - You should [draft a new release](https://github.com/Door43/translationStudio2/releases) using the recently pushed tag as the title. Be sure to include a list of new features as well as fixes. If you look at the last release you will find a link that shows all the commits made since that release. This is often a good source for organizing notes on the new release.
+* **Draft Release** - You should [draft a new release](https://github.com/unfoldingWord-dev/ts-android/releases) using the recently pushed tag as the title. Be sure to include a list of new features as well as fixes. If you look at the last release you will find a link that shows all the commits made since that release. This is often a good source for organizing notes on the new release.
