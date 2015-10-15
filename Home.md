@@ -17,4 +17,4 @@ A number of fonts are used in the app to support a range of locale and can be fo
 * [Zawgyi](http://www.rfa.org/burmese/help/font_download_english.html)
 
 ##What are the software dependencies?
-You can find a list of all the software dependencies in the [README](https://github.com/unfoldingWord-dev/ts-anroid/blob/master/README.md).
+You can find a list of all the software dependencies in the [README](https://github.com/unfoldingWord-dev/ts-android/blob/master/README.md).
