@@ -1,3 +1,5 @@
+> NOTE: we are not moving to Git LFS just yet so don't follow any of these instructions.
+
 Git Large File Storage (Git LFS) allows repositories to remain a manageable size while still providing versioning for large files. Details can be found at https://git-lfs.github.com
 
 > Skip to **Begin Using New History** if you just want instructions for migrating your local repository to the new repository history.
