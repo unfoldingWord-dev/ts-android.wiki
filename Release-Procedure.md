@@ -8,6 +8,10 @@ Here are the steps that should be taken when releasing a new version of the app.
 
 * **Run Tests** - A number of tests have been written to ensure critical components continue to function as improvements and fixes are made to the app. You should run these tests in order to ensure no regression has occurred.
 
+* **Provide An Upgrade Path** - You can run custom code when upgrading from one version to another in `com.door43.translationstudio.tasks.UpdateAppTask`.
+
+* **Bump Database Version (if necessary) and Provide Upgrade Path** - You can increase the database number and run custom code when upgrading (or downgrading) from one database version to another in `com.door43.translationstudio.core.IndexerSQLiteHelper`.
+
 * **Bump Build Number** - The build number is the machine readable version of the app. This number should be incremented any time the apk is being built to be shared (not just for public releases).
 
 * **Bump Version** - Releases should cause the version numbers to be incremented according to the [Semantic Versioning](http://semver.org/) guidelines.
