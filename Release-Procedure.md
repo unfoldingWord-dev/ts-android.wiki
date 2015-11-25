@@ -1,16 +1,12 @@
 Here are the steps that should be taken when releasing a new version of the app.
 
-* **Update Project Source** - For now we are packaging all of the available projects within the app (this may change in the future). In order to update the source you must use the latest version of the app to download *all* the sources. Then open up the developer tools within the app and export the source. This will provide you with an archive of the source which you may then copy/replace into the assets directory.
-
-> Important: when copying over the new project source you need to be sure to preserve the images in the obs project since these are not *yet* exported from the app. Later this process will be updated so you can blindly replace these files.
-
-* **Update Target Languages** - The target languages can be downloaded from the server [tS API v.2 specification](https://door43.org/en/dev/api/translationstudio). You should update the appropriate file within the assets with this content.
+* **Update Project Source** - For now we are packaging all of the available projects within the app (this may change in the future). In order to update the source you must use the latest version of the app to download *all* the sources (this includes target languages). Then open up the developer tools within the app and export the source. This will provide you with an archive of the source which you may then copy/replace into the assets directory.
 
 * **Run Tests** - A number of tests have been written to ensure critical components continue to function as improvements and fixes are made to the app. You should run these tests in order to ensure no regression has occurred.
 
-* **Provide An Upgrade Path** - You can run custom code when upgrading from one version to another in `com.door43.translationstudio.tasks.UpdateAppTask`.
+* **Provide An Upgrade Path** - You can run custom code when upgrading from one version to another in `com.door43.translationstudio.tasks.UpdateAppTask`. Generally you'll want to delete the old index so that the new one will be used.
 
-* **Bump Database Version (if necessary) and Provide Upgrade Path** - You can increase the database number and run custom code when upgrading (or downgrading) from one database version to another in `com.door43.translationstudio.core.IndexerSQLiteHelper`.
+* **Bump Database Version (if necessary) and Provide DB Upgrade Path** - You can increase the database number and run custom code when upgrading (or downgrading) from one database schema to another in `com.door43.translationstudio.core.IndexerSQLiteHelper`.
 
 * **Bump Build Number** - The build number is the machine readable version of the app. This number should be incremented any time the apk is being built to be shared (not just for public releases).
 
